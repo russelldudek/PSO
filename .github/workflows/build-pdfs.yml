@@ -1,0 +1,35 @@
+name: Generate application PDFs
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+permissions:
+  contents: write
+jobs:
+  pdfs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF renderer and checker
+        run: pip install 'weasyprint==68.0' pypdf
+      - name: Generate and verify exact application PDFs
+        run: |
+          mkdir -p docs
+          weasyprint resume.html docs/Russell-Dudek-PSO-Resume.pdf
+          weasyprint cover-letter.html docs/Russell-Dudek-PSO-Cover-Letter.pdf
+          python - <<'PY'
+          from pypdf import PdfReader
+          assert len(PdfReader('docs/Russell-Dudek-PSO-Resume.pdf').pages) == 2
+          assert len(PdfReader('docs/Russell-Dudek-PSO-Cover-Letter.pdf').pages) == 1
+          PY
+      - name: Commit PDFs
+        run: |
+          git config user.name 'candidate-campaign-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add docs/*.pdf
+          git diff --cached --quiet || git commit -m 'Generate application PDFs [skip ci]'
+          git push

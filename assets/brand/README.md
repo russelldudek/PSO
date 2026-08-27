@@ -1,0 +1,1 @@
+No official logo binary is committed. The public PSO press/media asset library is access-controlled, and a clean reusable official logo asset was not retrievable through the available public-source path. The campaign therefore uses the typeset company name for nominative employer identification rather than tracing or recreating the PSO mark.

@@ -1,0 +1,13 @@
+:root {
+  --ink: #151413;
+  --paper: #f5f0e6;
+  --paper-2: #eee6d8;
+  --white: #fffdf8;
+  --hall-red: #7f1d2d;
+  --hall-red-deep: #4b111a;
+  --brass: #b69052;
+  --brass-light: #d4b47d;
+  --muted: #726b62;
+  --line: rgba(21,20,19,.16);
+  --shadow: 0 24px 70px rgba(21,20,19,.15);
+}

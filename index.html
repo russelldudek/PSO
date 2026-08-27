@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Independent candidate vision by Russell Dudek for Director of Analytics & Insights at the Pittsburgh Symphony Orchestra.">
+  <title>Russell Dudek | Director of Analytics & Insights | Pittsburgh Symphony Orchestra</title>
+  <link rel="stylesheet" href="brand-tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav" aria-label="Primary navigation">
+    <a class="candidate-mark" href="#top" aria-label="Russell Dudek candidate vision home">RD</a>
+    <nav>
+      <a href="#common-score">Common Score</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#ninety">First 90 Days</a>
+      <a class="nav-cta" href="resume.html">Resume</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="employer-lockup" aria-label="Candidate vision for Pittsburgh Symphony Orchestra">
+          <div class="employer-name">Pittsburgh Symphony Orchestra</div>
+          <div class="independent">Independent candidate vision · Russell Dudek</div>
+        </div>
+        <p class="eyebrow">Director of Analytics &amp; Insights</p>
+        <h1>One score.<br>Seven departments.<br><em>Decisions everyone can trust.</em></h1>
+        <p class="lede">PSO is moving from foundational data infrastructure to organization-wide performance monitoring. The opportunity is not to create more dashboards. It is to create a shared performance language: one definition for each metric, one owner, one source, one cadence, and a clear decision behind every number.</p>
+        <div class="hero-note">Candidate thesis: <strong>the Metric Registry should behave like a score</strong> - different sections can play different parts, but everyone needs the same measure of time, meaning, and accountability.</div>
+      </div>
+
+      <div class="score-stage" aria-label="Animated illustration of seven departments aligning to a common metric score">
+        <div class="stage-label"><span>THE COMMON SCORE</span><b>Illustrative operating model</b></div>
+        <div class="staff" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i>
+          <span class="signal s1"></span><span class="signal s2"></span><span class="signal s3"></span>
+        </div>
+        <div class="departments" aria-hidden="true">
+          <span>Marketing</span><span>Development</span><span>Programming</span><span>Guest Experience</span><span>Finance</span><span>Education</span><span>Operations</span>
+        </div>
+        <div class="registry-rail">
+          <span>FORMULA</span><span>GRAIN</span><span>OWNER</span><span>CADENCE</span><span>SOURCE</span><span>SENSITIVITY</span>
+        </div>
+        <div class="decision-seal">SO WHAT?<small>Every KPI must inform a decision.</small></div>
+      </div>
+    </section>
+
+    <section class="moment" aria-labelledby="moment-title">
+      <div class="section-kicker">Why this role matters now</div>
+      <h2 id="moment-title">Growth makes trusted definitions more valuable, not less.</h2>
+      <p class="moment-intro">PSO reported record-setting sales momentum in FY2024-25 while serving a complex mix of patrons, donors, learners, community partners, and audiences. That creates a strong case for a business-facing analytics practice that can reconcile meaning across departments without flattening what each department needs to know.</p>
+      <div class="moment-grid">
+        <article><b>$9.48M</b><span>ticket sales in FY2024-25</span><small>17% above FY24</small></article>
+        <article><b>15,351</b><span>new households</span><small>most in a decade</small></article>
+        <article><b>37,000+</b><span>households reached at Heinz Hall</span><small>2024-25 season</small></article>
+        <article><b>3-part mix</b><span>earned + contributed + investment revenue</span><small>23.5% · 52.8% · 23.6%</small></article>
+      </div>
+      <p class="source-note">Public context from PSO's 2024-25 financial results. These are published organization-level figures, not internal BI assumptions.</p>
+    </section>
+
+    <section class="common-score" id="common-score" aria-labelledby="score-title">
+      <div class="section-kicker">The operating artifact</div>
+      <div class="section-head">
+        <div>
+          <h2 id="score-title">The Common Score</h2>
+          <p>A metric registry is not a data dictionary. It is an agreement about how the organization will make decisions. The model below turns the job description's required OCS discipline and “So What?” test into a practical intake and stewardship mechanism.</p>
+        </div>
+        <button id="resetScore" class="text-button" type="button">Reset to baseline</button>
+      </div>
+
+      <div class="score-workbench">
+        <div class="dept-tabs" role="tablist" aria-label="Illustrative department scenarios">
+          <button role="tab" aria-selected="true" data-dept="marketing">Marketing</button>
+          <button role="tab" aria-selected="false" data-dept="development">Development</button>
+          <button role="tab" aria-selected="false" data-dept="finance">Finance</button>
+          <button role="tab" aria-selected="false" data-dept="education">Education</button>
+          <button role="tab" aria-selected="false" data-dept="operations">Operations</button>
+        </div>
+
+        <div class="metric-card" aria-live="polite">
+          <div class="metric-meta"><span id="metricDept">Marketing</span><span>Illustrative example - not a PSO definition</span></div>
+          <h3 id="metricName">“New patron”</h3>
+          <p id="metricQuestion">What event makes a household “new,” what lookback period applies, and which ticketing source is authoritative?</p>
+          <div class="registry-grid">
+            <div><b>Formula</b><span id="metricFormula">Agree the qualifying event and lookback rule before build.</span></div>
+            <div><b>Grain</b><span id="metricGrain">Choose person vs household deliberately.</span></div>
+            <div><b>Owner</b><span id="metricOwner">Name one business metric owner.</span></div>
+            <div><b>Cadence</b><span id="metricCadence">Set the review rhythm to the decision.</span></div>
+            <div><b>Source</b><span id="metricSource">Identify one authoritative source and reconciliation path.</span></div>
+            <div><b>Sensitivity</b><span id="metricSensitivity">Classify patron data before distribution.</span></div>
+          </div>
+          <div class="so-what"><span>SO WHAT?</span><strong id="metricDecision">Can Marketing distinguish acquisition from reactivation and change channel investment accordingly?</strong></div>
+        </div>
+
+        <aside class="practice-rail">
+          <div><span>01</span><b>Frame the decision</b><p>Start with the business question, not a chart request.</p></div>
+          <div><span>02</span><b>Agree the definition</b><p>Resolve formula, grain, owner, cadence, source, sensitivity.</p></div>
+          <div><span>03</span><b>Reconcile the evidence</b><p>Partner with the Data Engineer on models and source consistency.</p></div>
+          <div><span>04</span><b>Deliver the insight</b><p>State the action, confidence, and consequence - not a data dump.</p></div>
+          <div><span>05</span><b>Steward the metric</b><p>Refine, retire, or replace KPIs as the work changes.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="evidence" id="evidence" aria-labelledby="evidence-title">
+      <div class="section-kicker">Why my evidence transfers</div>
+      <h2 id="evidence-title">I have spent my career making complex work legible across functions.</h2>
+      <div class="evidence-map">
+        <article>
+          <div class="evidence-role">Vape-Jet · Director of Operations · 2025-Present</div>
+          <h3>Cross-functional signals into operating decisions</h3>
+          <p>Leads AI-first operating transformation across production, purchasing, quality, customer success, support, engineering issue flow, ERP/Odoo, Jira, HubSpot, Slack, telemetry, and AI-assisted workflows. Connects factory, field, customer, and machine-fleet signals into prioritized work, dashboards, standard work, training, and accountability.</p>
+          <span>Relevance: stakeholder translation · dashboards · governance · data literacy · operating cadence</span>
+        </article>
+        <article>
+          <div class="evidence-role">Amazon · Operations Management / Site Leader · 2014-2018</div>
+          <h3>Metrics that had to change the shift, not decorate it</h3>
+          <p>Led launch and execution for Amazon Prime Pittsburgh in a 24/7 customer-backward environment supporting approximately five million second-day orders annually. Built leadership routines, labor planning, throughput visibility, escalation paths, and standard work across safety, quality, throughput, customer experience, and team engagement.</p>
+          <span>Relevance: KPI discipline · leading/lagging measures · executive-to-frontline translation · action cadence</span>
+        </article>
+        <article>
+          <div class="evidence-role">Compunetics · Director of Operations &amp; Engineering Management · 2000-2013</div>
+          <h3>Trust, traceability, and technical translation</h3>
+          <p>Led engineering, manufacturing, quality, customer delivery, and complex technical programs in advanced electronics and high-reliability environments. Built quality systems, performance measures, process controls, root-cause practices, and standard work while collaborating with high-consequence customers and partners.</p>
+          <span>Relevance: source-of-truth discipline · governance · quality gates · technical specifications</span>
+        </article>
+        <article>
+          <div class="evidence-role">DudeWorth + Enviro Social Capital</div>
+          <h3>Business questions before technology</h3>
+          <p>Builds AI-readiness and opportunity frameworks around value, feasibility, data readiness, governance, adoption burden, and time-to-value; previously co-led a public-private impact initiative that helped shape and evaluate a $200M Social Impact Bond feasibility concept for Pittsburgh infrastructure.</p>
+          <span>Relevance: hypothesis-driven analysis · mission context · stakeholder facilitation · decision framing</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="ninety" id="ninety" aria-labelledby="ninety-title">
+      <div class="section-kicker">How I would enter the role</div>
+      <h2 id="ninety-title">Three movements. One goal: make trusted analytics habitual.</h2>
+      <div class="movements">
+        <article><span>I · DAYS 1-30</span><h3>Agree the language</h3><ul><li>Structured intake with department heads around decisions, milestones, and recurring questions.</li><li>Inventory current KPI definitions, dashboards, reports, segmentation logic, owners, and refresh cadences.</li><li>Stand up the Metric Registry practice with OCS + sensitivity fields and a “So What?” gate.</li></ul></article>
+        <article><span>II · DAYS 31-60</span><h3>Build trust in the outputs</h3><ul><li>Prioritize a small cross-functional set of metrics where conflicting definitions create the most friction.</li><li>Partner with the Data Engineer on source reconciliation and semantic model choices.</li><li>Install BI intake scoring, quality gates, documentation expectations, and dashboard review cadence.</li></ul></article>
+        <article><span>III · DAYS 61-90</span><h3>Make insight part of the work</h3><ul><li>Launch a recurring BI portfolio review for leadership and departments.</li><li>Pair proactive analysis with explicit decision, recommended action, and confidence level.</li><li>Begin data-literacy coaching and retire low-value or duplicate metrics so the portfolio stays useful.</li></ul></article>
+      </div>
+    </section>
+
+    <section class="close">
+      <div>
+        <div class="section-kicker">The proposition</div>
+        <h2>PSO does not need a louder analytics function.<br>It needs a <em>trusted one.</em></h2>
+        <p>I would bring the operating discipline to make metric definitions explicit, dashboards answer real questions, and insights change how departments work - while keeping the organization’s mission, patrons, donors, and staff at the center of the system.</p>
+      </div>
+      <div class="close-actions">
+        <a class="button" href="resume.html">View role-aligned resume</a>
+        <a class="button secondary" href="cover-letter.html">Read cover letter</a>
+        <a class="contact-link" href="mailto:russelldudek@gmail.com">russelldudek@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Russell Dudek · Pittsburgh, Pennsylvania · 412.287.8640</span>
+    <span>Independent candidate work. Not affiliated with or endorsed by the Pittsburgh Symphony Orchestra.</span>
+    <span class="sources">Public context: PSO 2024-25 financial results, PSO mission, and the public Director of Analytics &amp; Insights posting.</span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
